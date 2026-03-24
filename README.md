@@ -59,11 +59,5 @@ HIGH means the port is immediately dangerous if publicly exposed. MEDIUM indicat
   Security Summary
   port 23 (Telnet): Transmits credentials in plaintext
 ```
-
-## Legal Notice
-
-Only scan networks and devices you own or have explicit permission to test. Unauthorized scanning is illegal.
-
 ## Author
-
 Bujji Asam — [LinkedIn](https://linkedin.com/in/bujjiasam) | [GitHub](https://github.com/bujjiasam)
