@@ -49,7 +49,10 @@ HIGH means the port is immediately dangerous if publicly exposed. MEDIUM indicat
   Target    : 192.168.0.1
   Scan Type : basic
 
-  Open Ports: 3  |  HIGH: 1  |  MEDIUM: 1  |  LOW: 1
+  Open Ports: 3
+  HIGH: 1
+  MEDIUM: 1  
+  LOW: 1
 
   PORT       SERVICE   RISK    REASON
   23/tcp     Telnet    HIGH    Transmits credentials in plaintext
